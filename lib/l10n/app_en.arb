@@ -150,5 +150,37 @@
   "languageSystem": "System default",
   "languageEnglish": "English",
   "languageGerman": "Deutsch",
-  "errorLoading": "Photos could not be loaded"
+  "errorLoading": "Photos could not be loaded",
+  "trimMp3": "Trim MP3",
+  "trimTitle": "Trim MP3",
+  "trimEmptyTitle": "Shorten an MP3",
+  "trimEmptyBody": "Pick an MP3 file, choose start and end while listening, and save the part you want as a new file. The original stays untouched.",
+  "trimPick": "Select MP3",
+  "trimPickOther": "Select another MP3",
+  "trimPlay": "Play",
+  "trimPause": "Pause",
+  "trimSelection": "Selection",
+  "trimStart": "Start",
+  "trimEnd": "End",
+  "trimSetToPlayhead": "Set here",
+  "trimNudgeBack": "0.1 s earlier",
+  "trimNudgeForward": "0.1 s later",
+  "trimNewLength": "New length: {length} · about {size}",
+  "@trimNewLength": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "trimLosslessNote": "Cut without re-encoding, so there is no quality loss. Cut points snap to the nearest MP3 frame (about 26 ms).",
+  "trimPreview": "Play selection",
+  "trimSave": "Save trimmed MP3",
+  "trimSaved": "Trimmed MP3 saved",
+  "trimSaveFailed": "The file could not be saved",
+  "trimNotMp3": "This file is not a supported MP3",
+  "trimLoadFailed": "The file could not be loaded"
 }

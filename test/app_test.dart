@@ -47,4 +47,15 @@ void main() {
     await c2.load();
     expect(c2.locale, const Locale('de'));
   });
+
+  testWidgets('opens the MP3 trimmer from the start screen', (tester) async {
+    await tester.pumpWidget(
+      ComprimageApp(localeController: LocaleController()),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Trim MP3'));
+    await tester.pumpAndSettle();
+    expect(find.text('Shorten an MP3'), findsOneWidget);
+    expect(find.text('Select MP3'), findsOneWidget);
+  });
 }

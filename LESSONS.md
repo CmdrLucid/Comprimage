@@ -51,6 +51,25 @@ section, or at the end if no section fits.
 - **The picker must refresh itself.** It reloads on app resume, on
   `PhotoManager` change notifications (debounced) and on pull-to-refresh.
 
+## MP3 trimming
+
+- **Cut MP3 at frame boundaries, without re-encoding.** `mp3_cutter.dart`
+  parses frame headers in pure Dart and copies whole frames, so there is no
+  quality loss and no native encoder. Precision is one frame (1152 samples,
+  ~26 ms at 44.1 kHz). The first frame after a cut may reference bit-reservoir
+  data from a dropped frame, which can give a few ms of glitch; standard for
+  lossless MP3 cutters.
+- **Rebuild the Xing/Info header.** VBR players read the duration from it. The
+  original LAME tag (gapless delay, CRC) is dropped since it no longer fits.
+  Verified with ffprobe on ffmpeg-made CBR and VBR files: correct duration, no
+  decode errors, ID3 title kept.
+- **file_picker 13 has a static API** (`FilePicker.pickFile`,
+  `FilePicker.saveFile`, `PlatformFile.readAsBytes()`), not
+  `FilePicker.platform`. `saveFile` opens the SAF create-document dialog on
+  Android, so no storage permission is needed.
+- **just_audio `play()` completes only when playback stops.** Do not await it.
+  Playback uses a temp copy because picked files may be `content://` URIs.
+
 ## Saving and deleting originals
 
 - **Replace mode deletes in one batch.** Originals are deleted with a single

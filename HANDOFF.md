@@ -1,12 +1,12 @@
 # HANDOFF.md
 
-Session date: 2026-11-12
+Session date: 2026-12-04
 
 ## State
 
 - App implemented on `dev` (English and German).
 - `flutter analyze` is clean.
-- 26 tests pass.
+- 45 tests pass.
 - CI build-only check on `dev` is added. Pushes to `dev` run analyze, test and
   the release APK build, and publish nothing.
 - CI APK build verified green on `dev` (first build ~11 min).
@@ -15,6 +15,11 @@ Session date: 2026-11-12
   pinned to Flutter 3.47.9.
 - `v0.1.2` released from `main` (2026-11-12): camera photos without
   MediaStore dimensions now listed; max edge fixed for rotated photos.
+- New in v0.2.0 (2026-12-04): **Trim MP3** (start screen button). Lossless
+  frame-based cut in pure Dart (`lib/services/mp3_cutter.dart`), playback via
+  `just_audio`, open/save via `file_picker` (SAF dialogs, no new permissions).
+  Verified with real ffmpeg-made CBR/VBR files (ffprobe: correct duration, no
+  decode errors). Not yet tested on a device.
 - Not yet tested on a real device.
 - Fixed (2026-11-12): newly taken photos did not appear in the picker. Cause:
   photo_manager's default `createTimeCond` caps at the time the albums were
@@ -46,6 +51,10 @@ Session date: 2026-11-12
      release `signingConfig`. It still uses the debug config.
 3. Persist compression settings between launches. Only the language is saved
    today.
+4. MP3 trim ideas: waveform display, fade in/out (would need re-encoding),
+   other formats (M4A/AAC needs a container parser). Check on a device that
+   the save dialog and playback work, and how large files (>100 MB) behave
+   (whole file is held in memory).
 
 ## Notes
 
@@ -54,7 +63,7 @@ Session date: 2026-11-12
 - To release: bump `version` in `pubspec.yaml`, merge `dev` into `main`,
   then push a `vX.Y.Z` tag (locally) or run the workflow manually on `main`
   with `version=vX.Y.Z` (agent sessions cannot push tags, see LESSONS.md).
-- Release URL: https://github.com/CmdrLucid/Comprimage/releases/tag/v0.1.2
+- Release URL: https://github.com/CmdrLucid/Comprimage/releases/tag/v0.2.0
 - Optional: split APKs per ABI to shrink the 54 MB universal APK.
 
 - `selectAllLoaded` and `newRun` exist in the ARB files but are not used in

@@ -255,4 +255,74 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get errorLoading => 'Fotos konnten nicht geladen werden';
+
+  @override
+  String get trimMp3 => 'MP3 schneiden';
+
+  @override
+  String get trimTitle => 'MP3 schneiden';
+
+  @override
+  String get trimEmptyTitle => 'MP3 kürzen';
+
+  @override
+  String get trimEmptyBody =>
+      'Wähle eine MP3-Datei, lege beim Anhören Start und Ende fest und speichere den gewünschten Teil als neue Datei. Das Original bleibt unverändert.';
+
+  @override
+  String get trimPick => 'MP3 auswählen';
+
+  @override
+  String get trimPickOther => 'Andere MP3 auswählen';
+
+  @override
+  String get trimPlay => 'Abspielen';
+
+  @override
+  String get trimPause => 'Pause';
+
+  @override
+  String get trimSelection => 'Auswahl';
+
+  @override
+  String get trimStart => 'Start';
+
+  @override
+  String get trimEnd => 'Ende';
+
+  @override
+  String get trimSetToPlayhead => 'Hier setzen';
+
+  @override
+  String get trimNudgeBack => '0,1 s früher';
+
+  @override
+  String get trimNudgeForward => '0,1 s später';
+
+  @override
+  String trimNewLength(String length, String size) {
+    return 'Neue Länge: $length · ca. $size';
+  }
+
+  @override
+  String get trimLosslessNote =>
+      'Geschnitten ohne Neukodierung, daher ohne Qualitätsverlust. Schnittpunkte rasten am nächsten MP3-Frame ein (ca. 26 ms).';
+
+  @override
+  String get trimPreview => 'Auswahl abspielen';
+
+  @override
+  String get trimSave => 'Gekürzte MP3 speichern';
+
+  @override
+  String get trimSaved => 'Gekürzte MP3 gespeichert';
+
+  @override
+  String get trimSaveFailed => 'Die Datei konnte nicht gespeichert werden';
+
+  @override
+  String get trimNotMp3 => 'Diese Datei ist keine unterstützte MP3';
+
+  @override
+  String get trimLoadFailed => 'Die Datei konnte nicht geladen werden';
 }

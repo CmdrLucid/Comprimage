@@ -511,6 +511,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Photos could not be loaded'**
   String get errorLoading;
+
+  /// No description provided for @trimMp3.
+  ///
+  /// In en, this message translates to:
+  /// **'Trim MP3'**
+  String get trimMp3;
+
+  /// No description provided for @trimTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Trim MP3'**
+  String get trimTitle;
+
+  /// No description provided for @trimEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shorten an MP3'**
+  String get trimEmptyTitle;
+
+  /// No description provided for @trimEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick an MP3 file, choose start and end while listening, and save the part you want as a new file. The original stays untouched.'**
+  String get trimEmptyBody;
+
+  /// No description provided for @trimPick.
+  ///
+  /// In en, this message translates to:
+  /// **'Select MP3'**
+  String get trimPick;
+
+  /// No description provided for @trimPickOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Select another MP3'**
+  String get trimPickOther;
+
+  /// No description provided for @trimPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get trimPlay;
+
+  /// No description provided for @trimPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get trimPause;
+
+  /// No description provided for @trimSelection.
+  ///
+  /// In en, this message translates to:
+  /// **'Selection'**
+  String get trimSelection;
+
+  /// No description provided for @trimStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get trimStart;
+
+  /// No description provided for @trimEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'End'**
+  String get trimEnd;
+
+  /// No description provided for @trimSetToPlayhead.
+  ///
+  /// In en, this message translates to:
+  /// **'Set here'**
+  String get trimSetToPlayhead;
+
+  /// No description provided for @trimNudgeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'0.1 s earlier'**
+  String get trimNudgeBack;
+
+  /// No description provided for @trimNudgeForward.
+  ///
+  /// In en, this message translates to:
+  /// **'0.1 s later'**
+  String get trimNudgeForward;
+
+  /// No description provided for @trimNewLength.
+  ///
+  /// In en, this message translates to:
+  /// **'New length: {length} · about {size}'**
+  String trimNewLength(String length, String size);
+
+  /// No description provided for @trimLosslessNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Cut without re-encoding, so there is no quality loss. Cut points snap to the nearest MP3 frame (about 26 ms).'**
+  String get trimLosslessNote;
+
+  /// No description provided for @trimPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Play selection'**
+  String get trimPreview;
+
+  /// No description provided for @trimSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save trimmed MP3'**
+  String get trimSave;
+
+  /// No description provided for @trimSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Trimmed MP3 saved'**
+  String get trimSaved;
+
+  /// No description provided for @trimSaveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The file could not be saved'**
+  String get trimSaveFailed;
+
+  /// No description provided for @trimNotMp3.
+  ///
+  /// In en, this message translates to:
+  /// **'This file is not a supported MP3'**
+  String get trimNotMp3;
+
+  /// No description provided for @trimLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The file could not be loaded'**
+  String get trimLoadFailed;
 }
 
 class _AppLocalizationsDelegate

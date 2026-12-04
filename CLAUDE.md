@@ -6,10 +6,11 @@ Guidance for AI agents working in this repository.
 
 Comprimage is a Flutter app for Android (package `de.comprimage.comprimage`,
 Dart SDK `^3.13.7`). It compresses gallery photos to JPEG or WebP entirely on
-the device. Languages: English (template) and German.
+the device, and trims MP3 files losslessly. Languages: English (template) and German.
 
 Key dependencies: `photo_manager` (gallery access and saving),
-`flutter_image_compress` (encoding), `shared_preferences` (saved language).
+`flutter_image_compress` (encoding), `shared_preferences` (saved language), `file_picker` (MP3 open/save dialogs),
+`just_audio` (MP3 playback).
 
 Layout and data flow: see `CODEMAP.md`. Project history and open work:
 `HANDOFF.md` and `LESSONS.md`.

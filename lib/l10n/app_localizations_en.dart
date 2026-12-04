@@ -255,4 +255,74 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorLoading => 'Photos could not be loaded';
+
+  @override
+  String get trimMp3 => 'Trim MP3';
+
+  @override
+  String get trimTitle => 'Trim MP3';
+
+  @override
+  String get trimEmptyTitle => 'Shorten an MP3';
+
+  @override
+  String get trimEmptyBody =>
+      'Pick an MP3 file, choose start and end while listening, and save the part you want as a new file. The original stays untouched.';
+
+  @override
+  String get trimPick => 'Select MP3';
+
+  @override
+  String get trimPickOther => 'Select another MP3';
+
+  @override
+  String get trimPlay => 'Play';
+
+  @override
+  String get trimPause => 'Pause';
+
+  @override
+  String get trimSelection => 'Selection';
+
+  @override
+  String get trimStart => 'Start';
+
+  @override
+  String get trimEnd => 'End';
+
+  @override
+  String get trimSetToPlayhead => 'Set here';
+
+  @override
+  String get trimNudgeBack => '0.1 s earlier';
+
+  @override
+  String get trimNudgeForward => '0.1 s later';
+
+  @override
+  String trimNewLength(String length, String size) {
+    return 'New length: $length · about $size';
+  }
+
+  @override
+  String get trimLosslessNote =>
+      'Cut without re-encoding, so there is no quality loss. Cut points snap to the nearest MP3 frame (about 26 ms).';
+
+  @override
+  String get trimPreview => 'Play selection';
+
+  @override
+  String get trimSave => 'Save trimmed MP3';
+
+  @override
+  String get trimSaved => 'Trimmed MP3 saved';
+
+  @override
+  String get trimSaveFailed => 'The file could not be saved';
+
+  @override
+  String get trimNotMp3 => 'This file is not a supported MP3';
+
+  @override
+  String get trimLoadFailed => 'The file could not be loaded';
 }

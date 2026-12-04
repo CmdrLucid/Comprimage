@@ -33,6 +33,12 @@ happens on the device.
   asks for confirmation; photos that were already processed are kept.
 - **Results and comparison**: a summary of total savings, a line per photo, and a
   before/after slider to compare the original with the compressed image.
+- **Trim MP3**: pick an MP3 file (from the start screen), listen to it, set the
+  start and end point with a range slider, fine-tune buttons (0.1 s) or "Set
+  here" at the playhead, preview the selection and save it as a new file via
+  the system save dialog. The cut is lossless (no re-encoding), snaps to the
+  nearest MP3 frame (about 26 ms) and keeps ID3 tags. The original file is not
+  changed.
 - **Languages**: English and German. The app follows the system language and
   falls back to English. The language can be changed from the app bar.
 
@@ -53,7 +59,8 @@ testing, but the signing will change once a real release keystore is in place.
 The app asks for access to your photos (`READ_MEDIA_IMAGES` on Android 13+,
 `READ_MEDIA_VISUAL_USER_SELECTED` for partial access, and the external storage
 permissions on Android 12 and older). `ACCESS_MEDIA_LOCATION` is used to read
-GPS data of the originals. The manifest does not request internet access.
+GPS data of the originals. MP3 trimming uses the system file picker and save
+dialog and needs no extra permission. The manifest does not request internet access.
 
 ## Development
 

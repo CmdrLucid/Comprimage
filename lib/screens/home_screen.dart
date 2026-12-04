@@ -10,6 +10,7 @@ import '../widgets/empty_state.dart';
 import 'picker_screen.dart';
 import 'progress_screen.dart';
 import 'results_screen.dart';
+import 'trim_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key, required this.localeController});
@@ -50,6 +51,11 @@ class _HomeScreenState extends State<HomeScreen> {
     await Navigator.of(context).push<void>(
       MaterialPageRoute(builder: (_) => ResultsScreen(results: results)),
     );
+  }
+
+  void _openTrim() {
+    Navigator.of(context)
+        .push<void>(MaterialPageRoute(builder: (_) => const TrimScreen()));
   }
 
   void _pickLanguage() {
@@ -124,6 +130,11 @@ class _HomeScreenState extends State<HomeScreen> {
                     onPressed: _gallery.openAppSettings,
                     child: Text(l.openSettings),
                   ),
+                  OutlinedButton.icon(
+                    onPressed: _openTrim,
+                    icon: const Icon(Icons.content_cut_rounded),
+                    label: Text(l.trimMp3),
+                  ),
                 ],
               )
             : EmptyState(
@@ -136,6 +147,11 @@ class _HomeScreenState extends State<HomeScreen> {
                     onPressed: _start,
                     icon: const Icon(Icons.add_photo_alternate_outlined),
                     label: Text(l.pickPhotos),
+                  ),
+                  OutlinedButton.icon(
+                    onPressed: _openTrim,
+                    icon: const Icon(Icons.content_cut_rounded),
+                    label: Text(l.trimMp3),
                   ),
                 ],
               ),
