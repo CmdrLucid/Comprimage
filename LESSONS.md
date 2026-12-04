@@ -13,6 +13,9 @@ section, or at the end if no section fits.
 - **The local container has no Android SDK.** APK builds cannot be verified
   locally, so check them in CI before tagging.
 - **No workflow artifacts.** APKs go to GitHub Releases only.
+- **Maven Central can answer 429 (Too Many Requests)** during the Gradle
+  step. That is transient, not a code problem: re-run the failed job
+  (`gh api -X POST repos/{owner}/{repo}/actions/runs/{id}/rerun-failed-jobs`).
 
 ## Build
 
